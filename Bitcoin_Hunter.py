@@ -8,7 +8,7 @@ HEIGHT = 600
 pygame.init()
 pygame.mixer.init()
 screen = pygame.display.set_mode((WIDTH, HEIGHT))
-pygame.display.set_caption("Game Apa Ini?")
+pygame.display.set_caption("Bitcoin Hunter")
 
 # --- Background ---
 background_asli = pygame.image.load("image\\bg.jpg").convert_alpha()
@@ -149,7 +149,7 @@ while True:
     
     end1_teks = font_menu.render("GAME OVER!!!", True, (255, 0, 0))
     end2_teks = font_menu.render(f"Skor Anda: {skor}", True, (0, 0, 255))
-    menu1_teks = font_menu.render("Game Apa Ini?", True, (255, 0, 0))
+    menu1_teks = font_menu.render("Bitcoin Hunter by Ihsan Dwi Putra 31-12-2025", True, (255, 0, 0))
     menu2_teks = font_main.render("Tekan tombol 'spasi' untuk main", True, (0, 255, 0))
 
     # === GAMBAR LAYAR ===
@@ -170,8 +170,8 @@ while True:
             screen.blit(level3_teks, (10, 550))
         
     elif game_state == "menu":
-        screen.blit(menu1_teks, (300, 230))
-        screen.blit(menu2_teks, (300, 290))
+        screen.blit(menu1_teks, (30, 230))
+        screen.blit(menu2_teks, (200, 290))
     else:
         screen.blit(end1_teks, (300, 200))
         screen.blit(end2_teks, (300, 250))
